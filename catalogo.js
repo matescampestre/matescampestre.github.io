@@ -5,7 +5,7 @@ const WHATSAPP_NUMBER = WHATSAPP_NUMBER_RAW.replace(/\D/g, "");
 // Pegá acá las filas que copies directamente de tu planilla (con o sin encabezados)
 // Columnas esperadas: id | categoria | nombre | estado | demora | precio | imagenes | detalle | descripcionLarga | precioAnterior (opcional)
 const DATOS_PLANILLA_TSV = `
-  coquito	Mate Criollo	Mate Coquito	stock	Entrega inmediata	$22,000.00	img/mate-coquito-1.jpg | img/mate-coquito-2.jpg	Calabaza pulida con Base de Cuero Crudo.
+coquito	Mate Criollo	Mate Coquito	stock	Entrega inmediata	$22,000.00	img/mate-coquito-1.jpg | img/mate-coquito-2.jpg	Calabaza pulida con Base de Cuero Crudo.
 mate-galleta	Mate Criollo	Mate Galleta	stock	Entrega inmediata	$26,000.00	img/galleta-1.jpg | img/galleta-2.jpg	Calabaza pulida con Base de Cuero Crudo con sol Argentino.
 torp-ref	Mate Torpedo	Torpedo con Refuerzo de Alpaca	stock	Entrega inmediata	$52,000	img/tor-re-1.jpg |img/tor-re-2.jpg |img/tor-re-3.jpg	Refuerzo de base, como la virola son de alpaca.
 imp-ref	Mate Imperial	Imperial con Refuerzo de Alpaca	stock	Entrega inmediata	$50,000	img/imp-ref-1.jpg |img/imp-ref-2.jpg | img/imp-ref-3.jpg	Cuenta con una calabaza premium, como con virola,fleje y refuerzo de base de alpaca.
@@ -31,7 +31,7 @@ bom-r-l	Bombillon	Bombillon Pico de Rey Liso con Bronce	stock	Entrega inmediata	
 b-loro	Bombilla	Pico de Loro	stock	Entrega inmediata	$5,500	img/b-loro-1.jpg | img/b-loro-2.jpg	Bombilla de acero.
 bom-pr-cr	Bombillon	Bombillon Premium Curvo	stock	Entrega inmediata	$36,000	img/bom-pr-cr-1.jpg	Trabajo artesanal con caño cincelado, dijes en bronce y alpaca.
 bom-r	Bombillon	Bombillon Pico de Rey	stock	Entrega inmediata	$9,000	img/bom-r-1.jpg | img/bom-r-2.jpg	Bombillono de acero.
-b-loro-c	Bombilla	Bombilla Pico de Loro Cincelada	stock	Entrega inmediata	$12,000	img/b-loro-c-1.jpg	Bombilla de acero con caño cincelado.
+b-loro-c	Bombilla	Bombilla Pico de Loro Cincelada	Encargué	Por encargué	$12,000	img/b-loro-c-1.jpg	Bombilla de acero con caño cincelado.
 c-cua	Canasta	Canasta Cuadrada	stock	Entrega inmediata	$18,000	img/c-cua-1.jpg | img/c-cua-2.jpg	Canasta para transportar todo lo necesario para un dia de mates.
 c-ov	Canasta	Canasta Ovalada	stock	Entrega inmediata	$16,000	img/c-ov-1.jpg | img/c-ov-2.jpg	Canasta para llevar tu termo y mate.
 tote	Bolso	Matera Tote Bag	stock	Entrega inmediata	$35,000	img/tote-1.jpg | img/tote-2.jpg | img/tote-3.jpg	Matera negra impermeable, gran espacio en su interior y bolsillos por fuera. Se puede usar como bolso o cartera.
