@@ -132,7 +132,7 @@ body {
   justify-content: flex-start;
   align-items: center;
   gap: 8px;
-  max-width: 560px;
+  max-width: 620px;
   margin: 0 auto 12px;
 }
 
@@ -164,7 +164,8 @@ body {
 .filtro-btn,
 .categoria-btn,
 .sub-categoria-btn,
-.sub-bombilla-btn {
+.sub-bombilla-btn,
+.sub-canasta-btn {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-size: 0.88rem;
   font-weight: 600;
@@ -188,7 +189,8 @@ body {
 }
 
 .sub-categoria-btn,
-.sub-bombilla-btn {
+.sub-bombilla-btn,
+.sub-canasta-btn {
   padding: 7px 12px;
   min-height: 35px;
   font-size: 0.84rem;
@@ -197,7 +199,8 @@ body {
 .filtro-btn:hover,
 .categoria-btn:hover,
 .sub-categoria-btn:hover,
-.sub-bombilla-btn:hover {
+.sub-bombilla-btn:hover,
+.sub-canasta-btn:hover {
   border-color: var(--cuero-medio);
   background-color: var(--fondo-suave);
 }
@@ -221,13 +224,14 @@ body {
 }
 
 .sub-categoria-btn.activo,
-.sub-bombilla-btn.activo {
+.sub-bombilla-btn.activo,
+.sub-canasta-btn.activo {
   background-color: var(--ambar);
   border-color: var(--ambar);
   color: #ffffff;
 }
 
-/* Sub-barras centradas y ocultas hasta que se elige Mates o Bombillas */
+/* Sub-barras centradas y ocultas hasta que se elige una categoría con subtipos */
 .sub-categorias-mates {
   display: none;
   flex-wrap: wrap;

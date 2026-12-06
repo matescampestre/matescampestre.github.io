@@ -150,6 +150,8 @@ const subBarraMates = document.getElementById("sub-categorias-mates");
 const botonesSubCategoria = document.querySelectorAll(".sub-categoria-btn");
 const subBarraBombillas = document.getElementById("sub-categorias-bombillas");
 const botonesSubBombilla = document.querySelectorAll(".sub-bombilla-btn");
+const subBarraCanastas = document.getElementById("sub-categorias-canastas");
+const botonesSubCanasta = document.querySelectorAll(".sub-canasta-btn");
 const btnWspGeneral = document.getElementById("btn-wsp-general");
 
 // Referencias del Modal
@@ -548,8 +550,27 @@ function esItemDeBombillas(catNormalizada, nombreNormalizado) {
   );
 }
 
+function esItemDeBolso(catNormalizada, nombreNormalizado, detalleNormalizado) {
+  return (
+    catNormalizada.includes("bolso") ||
+    catNormalizada.includes("matera") ||
+    nombreNormalizado.includes("bolso") ||
+    nombreNormalizado.includes("tote") ||
+    detalleNormalizado.includes("bolso")
+  );
+}
+
+function esItemDeCanastasYPortas(catNormalizada, nombreNormalizado, detalleNormalizado) {
+  return (
+    catNormalizada.includes("canasta") ||
+    nombreNormalizado.includes("canasta") ||
+    detalleNormalizado.includes("canasta")
+  );
+}
+
 let subBarraMatesAbierta = false;
 let subBarraBombillasAbierta = false;
+let subBarraCanastasAbierta = false;
 
 function actualizarVisibilidadSubBarras() {
   if (subBarraMates) {
@@ -557,6 +578,9 @@ function actualizarVisibilidadSubBarras() {
   }
   if (subBarraBombillas) {
     subBarraBombillas.classList.toggle("abierta", subBarraBombillasAbierta);
+  }
+  if (subBarraCanastas) {
+    subBarraCanastas.classList.toggle("abierta", subBarraCanastasAbierta);
   }
 }
 
@@ -566,6 +590,22 @@ function coincideCategoria(prod, categoriaSeleccionada) {
 
   const catProd = normalizarTexto(prod.categoria);
   const nombreProd = normalizarTexto(prod.nombre);
+  const detalleProd = normalizarTexto(prod.detalle);
+
+  if (sel === "canastas y bolsos") {
+    return (
+      esItemDeBolso(catProd, nombreProd, detalleProd) ||
+      esItemDeCanastasYPortas(catProd, nombreProd, detalleProd)
+    );
+  }
+
+  if (sel === "canastas" || sel === "canasta") {
+    return esItemDeCanastasYPortas(catProd, nombreProd, detalleProd);
+  }
+
+  if (sel === "bolsos" || sel === "bolso") {
+    return esItemDeBolso(catProd, nombreProd, detalleProd);
+  }
 
   if (sel === "bombillas y bombillones") {
     return esItemDeBombillas(catProd, nombreProd);
@@ -1033,6 +1073,12 @@ if (btnVerTodasOfertas) {
   });
 }
 
+function cerrarOtrasSubBarras(excepto) {
+  if (excepto !== "mates") subBarraMatesAbierta = false;
+  if (excepto !== "bombillas") subBarraBombillasAbierta = false;
+  if (excepto !== "canastas") subBarraCanastasAbierta = false;
+}
+
 botonesCategoria.forEach(btn => {
   btn.addEventListener("click", () => {
     const cat = btn.dataset.categoria;
@@ -1044,8 +1090,8 @@ botonesCategoria.forEach(btn => {
         actualizarVisibilidadSubBarras();
         return;
       }
+      cerrarOtrasSubBarras("mates");
       subBarraMatesAbierta = true;
-      subBarraBombillasAbierta = false;
       botonesSubCategoria.forEach((sb, idx) => sb.classList.toggle("activo", idx === 0));
     } else if (cat === "bombillas y bombillones") {
       if (yaEstabaActiva) {
@@ -1053,12 +1099,20 @@ botonesCategoria.forEach(btn => {
         actualizarVisibilidadSubBarras();
         return;
       }
+      cerrarOtrasSubBarras("bombillas");
       subBarraBombillasAbierta = true;
-      subBarraMatesAbierta = false;
       botonesSubBombilla.forEach((sb, idx) => sb.classList.toggle("activo", idx === 0));
+    } else if (cat === "canastas y bolsos") {
+      if (yaEstabaActiva) {
+        subBarraCanastasAbierta = !subBarraCanastasAbierta;
+        actualizarVisibilidadSubBarras();
+        return;
+      }
+      cerrarOtrasSubBarras("canastas");
+      subBarraCanastasAbierta = true;
+      botonesSubCanasta.forEach((sb, idx) => sb.classList.toggle("activo", idx === 0));
     } else {
-      subBarraMatesAbierta = false;
-      subBarraBombillasAbierta = false;
+      cerrarOtrasSubBarras(null);
     }
 
     botonesCategoria.forEach(b => b.classList.remove("activo"));
@@ -1072,8 +1126,8 @@ botonesSubCategoria.forEach(btn => {
     botonesSubCategoria.forEach(b => b.classList.remove("activo"));
     btn.classList.add("activo");
 
+    cerrarOtrasSubBarras("mates");
     subBarraMatesAbierta = true;
-    subBarraBombillasAbierta = false;
 
     botonesCategoria.forEach(b => {
       b.classList.toggle("activo", b.dataset.categoria === "mates");
@@ -1088,14 +1142,30 @@ botonesSubBombilla.forEach(btn => {
     botonesSubBombilla.forEach(b => b.classList.remove("activo"));
     btn.classList.add("activo");
 
+    cerrarOtrasSubBarras("bombillas");
     subBarraBombillasAbierta = true;
-    subBarraMatesAbierta = false;
 
     botonesCategoria.forEach(b => {
       b.classList.toggle("activo", b.dataset.categoria === "bombillas y bombillones");
     });
 
     renderizarProductos(filtroEstadoActual, btn.dataset.subbombilla);
+  });
+});
+
+botonesSubCanasta.forEach(btn => {
+  btn.addEventListener("click", () => {
+    botonesSubCanasta.forEach(b => b.classList.remove("activo"));
+    btn.classList.add("activo");
+
+    cerrarOtrasSubBarras("canastas");
+    subBarraCanastasAbierta = true;
+
+    botonesCategoria.forEach(b => {
+      b.classList.toggle("activo", b.dataset.categoria === "canastas y bolsos");
+    });
+
+    renderizarProductos(filtroEstadoActual, btn.dataset.subcanasta);
   });
 });
 
