@@ -118,7 +118,7 @@ body {
   background-color: var(--fondo-suave);
 }
 
-/* Contenedor principal y navegación centrada en formato escalonado */
+/* Contenedor principal y navegación centrada en el medio */
 .contenedor {
   max-width: 1180px;
   margin: 0 auto;
@@ -129,17 +129,29 @@ body {
 .barra-categorias {
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   gap: 8px;
-  max-width: 620px;
-  margin: 0 auto 12px;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.barra-filtros {
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(220, 202, 176, 0.75);
+}
+
+.navegacion-categorias {
+  margin-top: 4px;
+  margin-bottom: 16px;
 }
 
 .barra-filtros .filtro-btn:first-child,
 .barra-categorias .categoria-btn:first-child {
   flex: 0 0 auto;
   margin-right: 100%;
+  margin-left: 100%;
   white-space: nowrap;
 }
 
@@ -231,14 +243,14 @@ body {
   color: #ffffff;
 }
 
-/* Sub-barras centradas y ocultas hasta que se elige una categoría con subtipos */
+/* Sub-barras centradas con separación clara respecto a la categoría principal */
 .sub-categorias-mates {
   display: none;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
   gap: 8px;
-  margin: 4px auto 12px;
+  margin: 12px auto 12px;
   padding: 10px 12px;
   max-width: 780px;
   background-color: var(--fondo-suave);
