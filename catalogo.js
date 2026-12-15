@@ -69,6 +69,15 @@ comb-4	Oferta	Combo 4	stock	Entrega inmediata	$113,400	img/comb-4.jpeg	Mate impe
 comb-5	Oferta	Combo 5	stock	Entrega inmediata	$64,800	img/comb-5.jpeg	Mate criollo con virola de acero y base de cuero crudo, bombillon premium de alpaca y bronce y yerbero de gamuza.
 comb-6	Oferta	Combo 6	stock	Entrega inmediata	$65,700	img/comb-6.jpeg	Mate torpedo con virola cincelada y refuerzo en la base de 100% alpaca, bombillon pico de rey y yerbero de gamuza
 comb-7	Oferta	Combo 7	stock	Entrega inmediata	$54,900	img/comb-7.jpeg	Torpedo con virola de acero y bombilon premium.
+
+comb-1	Oferta	Combo 1	stock	Entrega inmediata	$58,950	img/comb-1.jpeg	Mate coquito, termo system y bombilla pico de loro.
+comb-2	Oferta	Combo 2	stock	Entrega inmediata	$50,400	img/comb-2.jpeg	Mate Galleta, termo media manija gris y bombilla pico de rey.
+comb-3	Oferta	Combo 3	stock	Entrega inmediata	$81,900	img/comb-3.jpeg	Torpedo Cincelado de Alpaca, termo system y bombillon pico de rey cincelado de bronce.
+
+comb-4	Oferta	Combo 4	stock	Entrega inmediata	$113,400	img/comb-4.jpeg	Mate imperial de cuero crudo con costura al tiento, termo system y pico de loro de alpaca.
+comb-5	Oferta	Combo 5	stock	Entrega inmediata	$64,800	img/comb-5.jpeg	Mate criollo con virola de acero y base de cuero crudo, bombillon premium de alpaca y bronce y yerbero de gamuza.
+comb-6	Oferta	Combo 6	stock	Entrega inmediata	$65,700	img/comb-6.jpeg	Mate torpedo con virola cincelada y refuerzo en la base de 100% alpaca, bombillon pico de rey y yerbero de gamuza
+comb-7	Oferta	Combo 7	stock	Entrega inmediata	$54,900	img/comb-7.jpeg	Torpedo con virola de acero y bombilon premium.
 `.trim();
 
 function parsearPrecio(valor) {
