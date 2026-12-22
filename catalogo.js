@@ -10,7 +10,7 @@ mate-galleta	Criollo	Mate Galleta	Stock	Entrega inmediata	$26,000.00	img/galleta
 torp-ref	Torpedo	Torpedo con Refuerzo de Alpaca	Stock	Entrega inmediata	$52,000	img/tor-re-1.jpg | img/tor-re-2.jpg | img/tor-re-3.jpg	Refuerzo de base, como la virola son de alpaca.
 imp-ref	Imperial	Imperial con Refuerzo de Alpaca	Stock	Entrega inmediata	$50,000	img/imp-ref-1.jpg | img/imp-ref-2.jpg | img/imp-ref-3.jpg	Cuenta con una calabaza premium, como con virola,fleje y refuerzo de base de alpaca.
 tor-acero	Torpedo	Torpedo Virola de Acero	Stock	Entrega inmediata	$25,000	img/tor-ace-1.jpg | img/tor-ace-2.jpg | img/tor-ace-3.jpg	Virola de acero.
-imp-crudo	Imperial	Imperial Cuero Crudo con Costura al Tiento	Stock	Entrega inmediata	$58,000	img/imp-crudo-1.jpg | img/imp-crudo-2.jpg | img/imp-crudo-3.jpg	Cuenta con una calabaza premium, como con virola y fleje de alpaca.
+imp-crudo	Imperial	Imperial Cuero Crudo con Costura al Tiento	Stock	Entrega inmediata	$58,000	img/imp-crudo-1.jpg | img/imp-crudo-2.jpg | img/imp-crudo-3.jpg | img/imp-crudo-4.jpg	Cuenta con una calabaza premium, como con virola y fleje de alpaca.
 cam-crudo	Camionero	Camionero de Cuero Crudo con Virola Volcada	Stock	Entrega inmediata	$64,000	img/cam-cr-1.jpg | img/cam-cr-3.jpg | img/cam-cr-4.jpg	Cuenta con una corona y detalles en bronce.
 b-ch	Bombilla	Bombilla Chata	Stock	Entrega inmediata	$3,000	img/b-ch-1.jpg	Bombilla de acero.
 yer-ga	Accesorios	Yerbero de gamuza	Stock	Entrega inmediata	$12,000	img/yer-ga-1.jpg | img/yer-ga-2.jpg	Cuenta con costura doble en el cierre y tiene una capacidad de 400g.
@@ -18,15 +18,14 @@ bom-alp-lis	Bombillon	Bombillon de Alpaca y Bronce Liso	Stock	Entrega inmediata	
 bom-or	Bombillon	Bombillon Orfebre	Stock	Entrega inmediata	$36,000	img/bom-or-1.jpg | img/bom-or-2.jpg	Un bombillon con caño cincelado semi curvo, con anillos diseñados y pala ancha de alpaca.
 bom-pr	Bombillon	Bombillon Premium Semi Curvo	Stock	Entrega inmediata	$36,000	img/bom-br-1.jpg | img/bom-br-2.jpg	Un bombillon con caño cincelado semi curvo, anillos diseñados de bronce y pala ancha de alpaca.
 bom-r-c	Bombillon	Bombillon Pico de Rey Cincelado con Bronce	Stock	Entrega inmediata	$20,000	img/bom-r-c-1.jpg | img/bom-r-c-2.jpg	Bombillon en combinacion de acero y bronce Cincelado.
-bom-loro-a	Bombillon	Bombillon Pico de Loro	Stock	Entrega inmediata	$24,000	img/bom-loro-a-1.jpg | img/bom-loro-a-2.jpg	Bombillon en combinacion de acero y bronce liso, con filtro ancho.
+bom-loro-a	Bombillon	Bombillon Pico de Loro	Encargue	Por encargue	$24,000	img/bom-loro-a-1.jpg | img/bom-loro-a-2.jpg	Bombillon en combinacion de acero y bronce liso, con filtro ancho.
 Crio-vir	Criollo	Criollo con Virola	Stock	Entrega inmediata	$32,000	img/Crio-vir-1.jpg | img/Crio-vir-2.jpg	Mate criollo con virola de acero y base regulable de cuero crudo.
 imp-al	Imperial	Imperial de Alpaca	Stock	Entrega inmediata	$34,000	img/imp-al-1.jpg | img/imp-al-2.jpg | img/imp-al-3.jpg	Interior de calabaza, con fleje y virola de alpaca.
 tor-al	Torpedo	Torpedo Cincelado	Stock	Entrega inmediata	$33,000	img/tor-al-1.jpg | img/tor-al-2.jpg | img/tor-al-3.jpg	Interior de calabaza, con virola de alpaca cincelada.
 tor-crio	Criollo	Torpedo Criollo	Stock	Entrega inmediata	$34,000	img/tor-crio-1.jpg | img/tor-crio-2.jpg	Calabaza pulida con virola de alpaca cincelada y base de cuero crudo.
-cam-alg	Criollo	Camionero de algarrobo	Stock	Entrega inmediata	$22,000	img/cam-alg-1.jpg | img/cam-alg-2.jpg | img/cam-alg-3.jpg	Virola de acero.
+cam-alg	Algarrobo	Camionero de algarrobo	Stock	Entrega inmediata	$22,000	img/cam-alg-1.jpg | img/cam-alg-2.jpg | img/cam-alg-3.jpg	Virola de acero.
 criollo	Criollo	Mate Criollo	Stock	Entrega inmediata	$18,000	img/criollo-1.jpg	Calabaza pulida con base de cuero crudo.
 tr-sys	Termos	Termo System	Stock	Entrega inmediata	$38,000	img/tr-sys-3.jpg | img/tr-sys-1.jpg | img/tr-sys-2.jpg	Termo con pico cebador, tiene la capacidad de 1,2L.
-tr-man	Termos	Termo Media Manija	Stock	Entrega inmediata	$22,000	img/tr-man-1.jpg | img/tr-man-2.jpg	Termo color gris.
 bom-r-l	Bombillon	Bombillon Pico de Rey Liso con Bronce	Stock	Entrega inmediata	$18,000	img/bom-r-l-1.jpg | img/bom-r-l-2.jpg	Compuesta por una combinacion de acero y bronce con filtro ancho.
 b-loro	Bombilla	Pico de Loro	Stock	Entrega inmediata	$5,500	img/b-loro-1.jpg | img/b-loro-2.jpg	Bombilla de acero.
 bom-pr-cr	Bombillon	Bombillon Premium Curvo	Stock	Entrega inmediata	$36,000	img/bom-pr-cr-1.jpg	Trabajo artesanal con caño cincelado, dijes en bronce y alpaca.
@@ -37,15 +36,18 @@ c-ov	Canasta	Canasta Ovalada	Stock	Entrega inmediata	$16,000	img/c-ov-1.jpg | im
 tote	Bolso	Matera Tote Bag	Stock	Entrega inmediata	$35,000	img/tote-1.jpg | img/tote-2.jpg | img/tote-3.jpg	Matera negra impermeable, gran espacio en su interior y bolsillos por fuera. Se puede usar como bolso o cartera.
 pr-b	Accesorios	Porta Bombilla	Stock	Entrega inmediata	$0	img/pr-b-1.jpg	Se hacen a medida para el uso que le de cada persona. Madera pinotea.
 cr-reg	Criollo	Mate Criollo con Virola de Acero	Stock	Entrega inmediata	$26,000	img/cr-reg-1.jpg | img/cr-reg-2.jpg | img/cr-reg-3.jpg | img/cr-reg-4.jpg	Compuesto por una virola de acero, con calabaza pulida y base de cuero crudo regulable.
+tor-c-lac	Torpedo	Torpedo Cuero Crudo al Lacre	Stock	Entrega inmediata	$65,000	img/tor-c-lac-1.jpg | img/tor-c-lac-2.jpg | img/tor-c-lac-3.jpg | img/tor-c-lac-4.jpg | img/tor-c-lac-5.jpg	Interior de calabaza, forrado a mano con costura tiento. Tanto su virola al lacre como el refuezo de la base son de 100% alpaca.
+c-pr	Criollo	Criollo Premium	Stock	Entrega inmediata		img/c-pr-1.jpg | img/c-pr-2.jpg | img/c-pr-3.jpg | img/c-pr-4.jpg	Mate Criollo de calabaza con virola, base y abrazadera de alpaca, y aplique frontal de flor de lis. Una pieza rústica, compacta y con mucha presencia, ideal para la ronda diaria.
+cam	Camionero	Camionero	Stock	Entrega inmediata	$26,000	img/cam-1.jpg | img/cam-2.jpg | img/cam-3.jpg | img/cam-4.jpg | img/cam-5.jpg	Mate de cuero vacuno marrón con virola lisa de acero, costura artesanal vista y base firme de cuatro patas. Cómodo al tacto, duradero y de estilo rústico.
 cam	Camionero	Camionero	Encargue	Por encargue	$26,000	img/cam-1.jpg	Interior de calabaza, con virola de acero.
 imp-labrado	Imperial	Imperial Cuero Repujado	Encargue	Por encargue	$40,000	img/imp-repu-1.jpg | img/imp-repu-2.jpg | img/imp-repu-3.jpg	Cuenta con una calabaza premium, como con virola y fleje de alpaca.
 imp-r-b	Imperial	Imperial con Refuerzos y Bolitas	Encargue	Por encargue	$56,000	img/imp-r-b-1.jpg | img/imp-r-b-2.jpg	Compuesto por una calabaza seleccionada,tanto la virola lisa como su guarda y los refuerzos de la base son de 100% alpaca.
 imp-c	Imperial	Imperial de Cuero Croco	Encargue	Por encargue	$38,000	img/imp-c-1.jpg	Interior de calabaza, tanto su virola lisa como su guarda son 100% alpaca.
-imp-cr-ref	Imperial	Imperial de Cuero Crudo al tiento con Refuerzos	Encargue	Por encargue	$74,000	img/imp-cr-ref-1.jpg | img/imp-cr-ref-2.jpg	Calabaza seleccionada, tanto su virola como su guarda y el refuerzo de la base son de 100% alpaca. Combinado con cuero crudo y una costura al tiento.
+imp-cr-ref	Imperial	Imperial de Cuero Crudo al tiento con Refuerzos	Encargue	Por encargue	$74,000	img/imp-cr-ref-1.jpg | img/imp-cr-ref-2.jpg	Calabaza seleccionada, tanto su virola como su guarda y el refuerzo de la base son 100% alpaca. Combinado con cuero crudo y una costura al tiento.
 cn-c-c	Canasta	Canasta de Cuero Cuadrada	Encargue	Por encargue	$48,000	img/cn-c-c-1.jpg	Canasta matera cuadrada en cuero vacuno negro con costuras claras a contraste, remaches reforzados y manija rígida.
 cn-c-o	Canasta	Canasta de Cuero Ovalada	Encargue	Por encargue	$46,000	img/cn-c-o-1.jpg	Canasta matera ovalada en cuero vacuno negro con labrado sutil, costuras claras a contraste, remaches y manija rígida.
 b-bar	Bolso	Bolso Bari	Encargue	Por encargue	$38,000	img/b-bar1.jpg	Bolso materocon detalles y manija en cuero suela, sujetador de termo,apertura frontal amplia y bolsillos laterales con doble cierre. Disponible en negro, verde oliva y arena
-t-m-n	Termos	Termo media manija	Encargue	Por encargue	$28,000	img/t-m-n-1.jpg | img/t-m-n-2.jpg | img/t-m-n-3.jpg	Termo media manija color negro.
+t-m-n	Termos	Termo media manija	Encargue	Por encargue	$28,000	img/t-m-n-1.jpg | img/t-m-n-2.jpg | img/t-m-n-3.jpg	Termo media manija
 p-ter	Canasta	Porta termo	Encargue	Por encargue	$20,000.00	img/p-ter-1.jpg	Matera de cuero negro con costura blanca en el borde, manija superior y tiras laterales.
 tor-c	MateTorpedo	Torpedo Cuero Crudo	Encargue	Por encargue	$54,000	img/tor-c-1.jpg | img/tor-c-2.jpg	Mate Torpedode calabaza forrado en cuero crudo claro con costura al tiento a mano, base de cuatro patas y virola de alpaca cincelada.
 tor-c-lac	Torpedo	Torpedo Cuero Crudo al Lacre	Encargue	Por encargue	$65,000	img/tor-c-lac-1.jpg | img/tor-c-lac-2.jpg	Interior de calabaza, forrado a mano con costura tiento. Tanto su virola al lacre como el refuezo de la base son de 100% alpaca.
@@ -56,28 +58,17 @@ tor-cr-lc	Criollo	Torpedo al Lacre Criollo	Encargue	Por encargue	$58,000	img/tor
 imp-cr-cal	Criollo	Imperial Criollo	Encargue	Por encargue	$34,500	img/imp-cr-cal.jpg	Mate de calabaza pulida, con virola lis y guarda de 100% alpaca, acompañado de una base de cuero crudo.
 imp-cr-liso	Criollo	Imperial Criollo Liso	Encargue	Por encargue	$38,000	img/imp-cr-liso.jpg	Mate artesanal de calabaza forrado en cuero negro con costuras cruzadas, posamate de cuero a juego y virola ancha cincelada con guarda geométr
 imp-cr-rep	Criollo	Imperial Criollo cuero Repujado	Encargue	Por encargue	$46,000	img/imp-cr-rep.jpg	Interior de calabaza, cuero repujado, virola mixta y una base de cuero.
-ran	Criollo	Ranchero	Encargue	Por encargue	$32,000	img/ran-1.jpg	Mate de algarrobo, pintado. Con detalle de la cruz en su frente.
+ran	Algarrobo	Ranchero	Encargue	Por encargue	$32,000	img/ran-1.jpg	Mate de algarrobo, pintado. Con detalle de la cruz en su frente.
 tote-cr	Bolso	Tote bag Cremita	Encargue	Por encargue	$35,000	img/tote-cr-1.jpg	Matera Cremita impermeable, gran espacio en su interior y bolsillos por fuera. Se puede usar como bolso o cartera.
 imp-r-b-rep	Imperial	Imperial con Refuerzos y Bolitas Repujado	Encargue	Por encargue	$58,000	img/imp-r-b-rep-1.jpg | img/imp-r-b-rep-2.jpg | img/imp-r-b-rep-3.jpg | img/imp-r-b-rep-4.jpg	Compuesto por una calabaza seleccionada,tanto la virola lisa como su guarda y los refuerzos de la base son de 100% alpaca. Combinado con su cuero repujado.
 c-aut	Canasta	Porta mate	Encargue	Por encargue	$10,000	img/c-aut-1.jpg	Porta mate para el auto.
+comb-1	Oferta	Combo 1	Stock	Entrega inmediata	$58,950	img/comb-1.jpeg	Mate coquito, termo system y bombilla pico de loro.
+comb-3	Oferta	Combo 3	Stock	Entrega inmediata	$81,900	img/comb-3.jpeg	Torpedo Cincelado de Alpaca, termo system y bombillon pico de rey cincelado de bronce.
+comb-4	Oferta	Combo 4	Stock	Entrega inmediata	$113,400	img/comb-4.jpeg	Mate imperial de cuero crudo con costura al tiento, termo system y pico de loro de alpaca.
+comb-5	Oferta	Combo 5	Stock	Entrega inmediata	$64,800	img/comb-5.jpeg	Mate criollo con virola de acero y base de cuero crudo, bombillon premium de alpaca y bronce y yerbero de gamuza.
+comb-6	Oferta	Combo 6	Stock	Entrega inmediata	$65,700	img/comb-6.jpeg	Mate torpedo con virola cincelada y refuerzo en la base de 100% alpaca, bombillon pico de rey y yerbero de gamuza
+comb-7	Oferta	Combo 7	Stock	Entrega inmediata	$54,900	img/comb-7.jpeg	Torpedo con virola de acero y bombilon premium.
 
-comb-1	Oferta	Combo 1	stock	Entrega inmediata	$58,950	img/comb-1.jpeg	Mate coquito, termo system y bombilla pico de loro.
-comb-2	Oferta	Combo 2	stock	Entrega inmediata	$50,400	img/comb-2.jpeg	Mate Galleta, termo media manija gris y bombilla pico de rey.
-comb-3	Oferta	Combo 3	stock	Entrega inmediata	$81,900	img/comb-3.jpeg	Torpedo Cincelado de Alpaca, termo system y bombillon pico de rey cincelado de bronce.
-
-comb-4	Oferta	Combo 4	stock	Entrega inmediata	$113,400	img/comb-4.jpeg	Mate imperial de cuero crudo con costura al tiento, termo system y pico de loro de alpaca.
-comb-5	Oferta	Combo 5	stock	Entrega inmediata	$64,800	img/comb-5.jpeg	Mate criollo con virola de acero y base de cuero crudo, bombillon premium de alpaca y bronce y yerbero de gamuza.
-comb-6	Oferta	Combo 6	stock	Entrega inmediata	$65,700	img/comb-6.jpeg	Mate torpedo con virola cincelada y refuerzo en la base de 100% alpaca, bombillon pico de rey y yerbero de gamuza
-comb-7	Oferta	Combo 7	stock	Entrega inmediata	$54,900	img/comb-7.jpeg	Torpedo con virola de acero y bombilon premium.
-
-comb-1	Oferta	Combo 1	stock	Entrega inmediata	$58,950	img/comb-1.jpeg	Mate coquito, termo system y bombilla pico de loro.
-comb-2	Oferta	Combo 2	stock	Entrega inmediata	$50,400	img/comb-2.jpeg	Mate Galleta, termo media manija gris y bombilla pico de rey.
-comb-3	Oferta	Combo 3	stock	Entrega inmediata	$81,900	img/comb-3.jpeg	Torpedo Cincelado de Alpaca, termo system y bombillon pico de rey cincelado de bronce.
-
-comb-4	Oferta	Combo 4	stock	Entrega inmediata	$113,400	img/comb-4.jpeg	Mate imperial de cuero crudo con costura al tiento, termo system y pico de loro de alpaca.
-comb-5	Oferta	Combo 5	stock	Entrega inmediata	$64,800	img/comb-5.jpeg	Mate criollo con virola de acero y base de cuero crudo, bombillon premium de alpaca y bronce y yerbero de gamuza.
-comb-6	Oferta	Combo 6	stock	Entrega inmediata	$65,700	img/comb-6.jpeg	Mate torpedo con virola cincelada y refuerzo en la base de 100% alpaca, bombillon pico de rey y yerbero de gamuza
-comb-7	Oferta	Combo 7	stock	Entrega inmediata	$54,900	img/comb-7.jpeg	Torpedo con virola de acero y bombilon premium.
 `.trim();
 
 function parsearPrecio(valor) {
@@ -646,6 +637,11 @@ function coincideCategoria(prod, categoriaSeleccionada) {
     return esCategoriaDeMate(catProd);
   }
 
+ const esAlgarrobo =
+    catProd.includes("algarrobo") ||
+    nombreProd.includes("algarrobo") ||
+    detalleProd.includes("algarrobo");
+
   if (
     sel === "algarrobo" ||
     sel === "mate algarrobo" ||
@@ -653,29 +649,24 @@ function coincideCategoria(prod, categoriaSeleccionada) {
     sel === "mate de algarrobo" ||
     sel === "mates de algarrobo"
   ) {
-    return (
-      catProd.includes("algarrobo") ||
-      nombreProd.includes("algarrobo") ||
-      detalleProd.includes("algarrobo")
-    );
+    return esAlgarrobo;
   }
 
   if (sel === "criollo" || sel === "mate criollo") {
-    return catProd.includes("criollo") || nombreProd.includes("criollo");
+    return !esAlgarrobo && catProd.includes("criollo");
   }
 
   if (sel === "imperial" || sel === "mate imperial") {
-    return catProd.includes("imperial") || nombreProd.includes("imperial");
+    return !esAlgarrobo && catProd.includes("imperial");
   }
 
   if (sel === "camionero" || sel === "mate camionero") {
-    return catProd.includes("camionero") || nombreProd.includes("camionero");
+    return !esAlgarrobo && catProd.includes("camionero");
   }
 
   if (sel === "torpedo" || sel === "mate torpedo" || sel === "matetorpedo") {
-    return catProd.includes("torpedo") || nombreProd.includes("torpedo");
+    return !esAlgarrobo && catProd.includes("torpedo");
   }
-
   return catProd === sel || catProd.includes(sel);
 }
 
